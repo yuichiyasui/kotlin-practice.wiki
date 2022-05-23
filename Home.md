@@ -29,7 +29,7 @@
 | building | VARCHAR(255) | |
 | phone_number | VARCHAR(15) | |
 | created_at | TIMESTAMP | NOT NULL |
-| updated_at | TIMESTAMP | NOT NULL |
+| updated_at | TIMESTAMP | |
 | deleted_at | TIMESTAMP | |
 | deleted | BOOLEAN | NOT NULL |
 
