@@ -1,6 +1,3 @@
-## 実践内容
-- Kotlin で Springboot を使った REST API のサンプルを作成する
-
 ## API概要
 - 連絡先管理ツールの REST API
 - 連絡先の登録, 参照, 編集, 削除ができる
